@@ -65,4 +65,4 @@ python pdf_tool.py extract source.pdf 2-5 output.pdf
 pytest test_pdf_tool.py
 ```
 
-_Developed as the final project for Harvard's CS50x._
+_Developed as the final project for Harvard's CS50P._
